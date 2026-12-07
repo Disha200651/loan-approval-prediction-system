@@ -23,21 +23,6 @@
 
 ---
 
-## Dashboard Preview
-
-> *Tip: Upload your dashboard screenshots into `docs/screenshots/` on GitHub so they render automatically below.*
-
-### 1. Underwriting Evaluation, Calibrated Score & SHAP Drivers
-![Underwriting Evaluation and SHAP Output](docs/screenshots/underwriting_output.png)
-
-### 2. Model Evaluation, ROC Curves & Global Feature Importance
-![Model Metrics, ROC Curves and Feature Importance](docs/screenshots/model_evaluation.png)
-
-### 3. Fairness Audit, Business Cost Simulator & Bulk CSV Decision Log
-![Fairness Audit, Cost Simulator and Decision Audit Log](docs/screenshots/fairness_and_audit_log.png)
-
----
-
 ## Core Capabilities
 
 | Module | What It Does |
