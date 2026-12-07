@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreditLens AI — Officer Login</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #38bdf8 0%, #34d399 48%, #fbbf24 100%);
+      padding: 24px;
+    }
+    .glass-card {
+      width: 100%;
+      max-width: 430px;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.16);
+    }
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, #0284c7, #0d9488);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 26px; color: #0f172a; margin-bottom: 6px; }
+    p.sub { font-size: 14px; color: #334155; margin-bottom: 22px; }
+    label { display: block; font-size: 13px; font-weight: 600; color: #1e293b; margin-bottom: 6px; }
+    input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(14, 116, 144, 0.25);
+      background: rgba(255, 255, 255, 0.92);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(90deg, #0284c7, #10b981);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(2, 132, 199, 0.3);
+    }
+    .footer-link { margin-top: 18px; text-align: center; font-size: 13px; color: #334155; }
+    .footer-link a { color: #0369a1; font-weight: 700; text-decoration: none; }
+    .errorlist { color: #dc2626; font-size: 13px; margin-bottom: 12px; list-style: none; }
+  </style>
+</head>
+<body>
+  <div class="glass-card">
+    <span class="badge">DECISION-SUPPORT WORKSPACE</span>
+    <h1>CreditLens AI</h1>
+    <p class="sub">Sign in as a Loan Officer to evaluate applications and audit model fairness.</p>
+    <form method="post">
+      {% csrf_token %}
+      {{ form.non_field_errors }}
+      <label for="id_username">Username</label>
+      {{ form.username }}
+      <label for="id_password">Password</label>
+      {{ form.password }}
+      <button type="submit">Sign In</button>
+    </form>
+    <div class="footer-link">
+      New loan officer? <a href="{% url 'register' %}">Create an account</a>
+    </div>
+  </div>
+</body>
+</html>
